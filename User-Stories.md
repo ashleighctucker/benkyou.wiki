@@ -1,3 +1,5 @@
+# General
+
 ***Replace default README File***
 **User Story**
 As a Project Manager, I want to see a completed Readme file so that I can understand more about your project. 
@@ -30,7 +32,7 @@ As a Developer, I want to display links to my GitHub and LinkedIn profiles so th
 
 
 ***
-
+# User Auth
 
 ***Sign Up Functionality***
 **User Story**
@@ -95,7 +97,7 @@ As a User, I would like to see at least basic styling on the signup and login fo
 - [ ] Sign up and Login forms have been styled appropriately. 
 
 ***
-
+# Decks
 
 ***Deck Creation***
 **User Story**
@@ -127,7 +129,7 @@ As a logged in user, I would like to be able to delete my decks.
 
 
 ***
-
+# Cards
 
 ***Card Creation***
 **User Story**
@@ -160,7 +162,7 @@ As a logged in user, I would like to be able to delete my cards.
 
 
 ***
-
+# Deck Lists
 
 ***Deck List Creation***
 **User Story**
@@ -193,7 +195,7 @@ As a logged in user, I would like to be able to delete a list of decks.
 
 
 ***
-
+# Badges
 
 ***Badge Viewing***
 **User Story**
