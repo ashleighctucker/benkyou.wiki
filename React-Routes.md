@@ -6,6 +6,8 @@
 
 * User profile located at:
   * `/profile`
+    * Includes links to decks, lists and a lists of badges 
+
 
 # Decks & Cards (Manabu)
 
@@ -49,6 +51,15 @@
 
 * View Search Results at:
   * `/manabu/search-results`
+
+# Badges (explore)
+
+* View Available Badges:
+  * `/manabu/badges`
+
+* Badge Leader Board:
+  * `/manabu/gakusei`
+
 
 
 
