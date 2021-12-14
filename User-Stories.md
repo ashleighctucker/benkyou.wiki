@@ -1,31 +1,31 @@
 # General
 
-***Replace default README File***
-**User Story**
+##  Replace default README File
+### User Story
 As a Project Manager, I want to see a completed Readme file so that I can understand more about your project. 
 **Acceptance Criteria**
 - [ ] Readme located at the root of your project has been updated with info from the wiki.   
 
 
 
-***Replace default favicon File***
-**User Story**
+## Replace default favicon File
+### User Story
 As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs. 
 **Acceptance Criteria**
 - [ ] Favicon has been updated from the default icon provided by the project starter
 
 
 
-***Deploy for the first time***
-**User Story**
+## Deploy for the first time
+### User Story
 As a Developer, I want to deploy Manabu to Heroku so that I can make sure I can deploy changes consistently. 
 **Acceptance Criteria**
 - [ ] The cloned starter app has been deployed to Heroku.
 
 
 
-***Create About Links on the Home Page***
-**User Story**
+## Create About Links on the Home Page
+### User Story
 As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective hiring managers can learn more about me after looking at my project. 
 **Acceptance Criteria**
 - [ ] Links to your LinkedIn and GitHub profiles should appear on the homepage of your application 
@@ -34,8 +34,8 @@ As a Developer, I want to display links to my GitHub and LinkedIn profiles so th
 ***
 # User Auth
 
-***Sign Up Functionality***
-**User Story**
+## Sign Up Functionality
+### User Story
 As a User, I want to create an account so I can use Manabu. 
 **Acceptance Criteria**
 - [ ] A link/button appears in the navigation for Sign Up (only when not already logged in)
@@ -46,8 +46,8 @@ As a User, I want to create an account so I can use Manabu.
 
 
 
-***Login Functionality***
-**User Story**
+## Login Functionality
+### User Story
 As a User, I want to login with my previously created account so I can use Manabu. 
 **Acceptance Criteria**
 - [ ] A link/button appears in the navigation for Log In (only when not already logged in)
@@ -58,8 +58,8 @@ As a User, I want to login with my previously created account so I can use Manab
 
 
 
-***User Error handling Complete***
-**User Story**
+## User Error handling Complete
+### User Story
 As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a good experience when using Manabu. 
 **Acceptance Criteria**
 - [ ] (Log In) If the username/password combination is wrong, or the user does not exist the login fails. 
@@ -69,8 +69,8 @@ As a Developer, I want to validate the LogIn/Signup forms being submitted so my 
 
 
 
-***Logout Functionality Complete***
-**User Story**
+## Logout Functionality Complete
+### User Story
 As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission. 
 **Acceptance Criteria**
 - [ ] A link/button appears in the navigation for Log Out (only when logged in)
@@ -80,8 +80,8 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 
 
 
-***Demo Login Functionality Complete***
-**User Story**
+## Demo Login Functionality Complete
+### User Story
 As a Project Manager, I can use a Demo Account so that I can use Manabu without having to use the signup form.  
 **Acceptance Criteria**
 - [ ] A button appears in the login and signup modals to login to the Demo account.
@@ -90,8 +90,8 @@ As a Project Manager, I can use a Demo Account so that I can use Manabu without 
 
 
 
-***Auth Styling Complete***
-**User Story**
+## Auth Styling Complete
+### User Story
 As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. 
 **Acceptance Criteria**
 - [ ] Sign up and Login forms have been styled appropriately. 
@@ -99,8 +99,8 @@ As a User, I would like to see at least basic styling on the signup and login fo
 ***
 # Decks
 
-***Deck Creation***
-**User Story**
+## Deck Creation
+### User Story
 As a logged in user, I would like to be able to create a new deck so that I can add cards to it. 
 **Acceptance Criteria**
 - [ ] The profile page has a button that links to a page to create a new deck
@@ -109,8 +109,8 @@ As a logged in user, I would like to be able to create a new deck so that I can 
 - [ ] After clicking the create deck button a new deck is created and the user is redirected to the deck view.
 
 
-***Deck Editing***
-**User Story**
+## Deck Editing
+### User Story
 As a logged in user, I would like to be able to edit my decks. 
 **Acceptance Criteria**
 - [ ] The deck view will have an edit button that will then allow you to edit the title/photo url/category of the deck
@@ -118,8 +118,8 @@ As a logged in user, I would like to be able to edit my decks.
 - [ ] After clicking the save edit button the deck edit is saved and the user remains on that deck's view page. 
 
 
-***Deck Deleing***
-**User Story**
+## Deck Deleing
+### User Story
 As a logged in user, I would like to be able to delete my decks. 
 **Acceptance Criteria**
 - [ ] On the deck view page there is button to delete the deck, which brings up a confirmation modal. 
@@ -131,8 +131,8 @@ As a logged in user, I would like to be able to delete my decks.
 ***
 # Cards
 
-***Card Creation***
-**User Story**
+## Card Creation
+### User Story
 As a logged in user, I would like to be able to add cards to my deck. 
 **Acceptance Criteria**
 - [ ] On the deck view page, I will have a button to add a card to a deck. 
@@ -141,8 +141,8 @@ As a logged in user, I would like to be able to add cards to my deck.
 - [ ] A new card is created when the create card button is clicked 
 - [ ] On creation the user is directed back to the deck view. 
 
-***Card Editing***
-**User Story**
+## Card Editing
+### User Story
 As a logged in user, I would like to be able to edit the cards in my decks. 
 **Acceptance Criteria**
 - [ ] On the deck view page, I will have buttons on each card to edit the card.
@@ -151,8 +151,8 @@ As a logged in user, I would like to be able to edit the cards in my decks.
 - [ ] The card is edited once the edit card button is clicked
 - [ ] On creation the user is directed back to the deck view. (will be the new deck, if the user changed which deck the card is associated with)
 
-***Card Deleting***
-**User Story**
+## Card Deleting
+### User Story
 As a logged in user, I would like to be able to delete my cards.
 - [ ] On the deck view page, I will have buttons on each card to delete the card.
 - [ ] This will pull up a confirm delete modal, which will tell you this cannot be undone. 
@@ -164,8 +164,8 @@ As a logged in user, I would like to be able to delete my cards.
 ***
 # Deck Lists
 
-***Deck List Creation***
-**User Story**
+## Deck List Creation
+### User Story
 As a logged in user, I would like to be able to create a list of decks. 
 - [ ] On a user's profile page, there will be a button to link to create a deck list. 
 - [ ] This will pull up a form to create a new deck list, which will allow you to search for decks and choose them to add them to your list. You will also need to add a title. 
@@ -173,8 +173,8 @@ As a logged in user, I would like to be able to create a list of decks.
 - [ ] A new list is created when the create list button is clicked 
 - [ ] Redirects to the Deck List view (similar to deck view)
 
-***Deck List Editing***
-**User Story**
+## Deck List Editing
+### User Story
 As a logged in user, I would like to be able to edit a list of decks. 
 - [ ] On the deck list view, you will have a button to edit the deck list. 
 - [ ] This will pull up a modal to add/remove decks to the list. Or change the title. 
@@ -183,8 +183,8 @@ As a logged in user, I would like to be able to edit a list of decks.
 - [ ] Redirects to the Deck List view (similar to deck view)
 
 
-***Deck List Deleting***
-**User Story**
+## Deck List Deleting
+### User Story
 As a logged in user, I would like to be able to delete a list of decks. 
 - [ ] On the deck list view, you will have a button to delete the deck list. 
 - [ ] This will pull up a confirm delete modal. 
@@ -197,8 +197,8 @@ As a logged in user, I would like to be able to delete a list of decks.
 ***
 # Badges
 
-***Badge Viewing***
-**User Story**
+## Badge Viewing
+### User Story
 As a logged in user, I can see my badges in my profile. 
 - [ ] On each deck page there is a button to mark the deck as mastered 
 - [ ] After mastering decks, users are sometimes rewarded badges which will be displayed on the profile page 
