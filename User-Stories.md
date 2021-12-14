@@ -61,7 +61,7 @@ As a User, I want to login with my previously created account so I can use Manab
 ## User Error handling Complete
 ### User Story
 As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a good experience when using Manabu. 
-### Acceptance Criteria
+* Acceptance Criteria
 - [ ] (Log In) If the username/password combination is wrong, or the user does not exist the login fails. 
 - [ ] (Log In) A message is displayed to the end user indicating which fields are invalid. 
 - [ ] (Sign Up) If the username/email already exists, the signup form fails
