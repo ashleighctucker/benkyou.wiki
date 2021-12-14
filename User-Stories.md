@@ -29,6 +29,8 @@ As a Developer, I want to display links to my GitHub and LinkedIn profiles so th
 - [ ] Links to your LinkedIn and GitHub profiles should appear on the homepage of your application 
 
 
+***
+
 
 ***Sign Up Functionality***
 **User Story**
@@ -92,6 +94,8 @@ As a User, I would like to see at least basic styling on the signup and login fo
 **Acceptance Criteria**
 - [ ] Sign up and Login forms have been styled appropriately. 
 
+***
+
 
 ***Deck Creation***
 **User Story**
@@ -120,6 +124,10 @@ As a logged in user, I would like to be able to delete my decks.
 - [ ] The confirmation modal will tell you that this cannot be undone, and the cards in your deck will not be removed if you don't move them to another deck first. There will be a cancel button and a confirm delete button. 
 - [ ] The cancel button will close the modal 
 - [ ] The confirm delete button will cascade delete the deck, with all of its cards, and redirect to the profile page. 
+
+
+***
+
 
 ***Card Creation***
 **User Story**
@@ -150,6 +158,10 @@ As a logged in user, I would like to be able to delete my cards.
 - [ ] The cancel button will close the modal
 - [ ] The confirm delete button will delete the card 
 
+
+***
+
+
 ***Deck List Creation***
 **User Story**
 As a logged in user, I would like to be able to create a list of decks. 
@@ -178,6 +190,10 @@ As a logged in user, I would like to be able to delete a list of decks.
 - [ ] The modal closes on cancel
 - [ ] The list is deleted when the confirm delete button is clicked 
 - [ ] Redirects to the profile page
+
+
+***
+
 
 ***Badge Viewing***
 **User Story**
