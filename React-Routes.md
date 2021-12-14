@@ -48,7 +48,7 @@
   * `/manabu/categories/:categoryId` (shows decks in the db in that category, sorted by recently updated)
 
 * View Search Results at:
-  * `/manabu/search/results`
+  * `/manabu/search-results`
 
 
 
