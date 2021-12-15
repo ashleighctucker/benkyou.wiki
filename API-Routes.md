@@ -21,6 +21,9 @@
 * As a logged in user, I can edit a card
   * PUT `/api/cards/:cardId/`
 
+* As a logged in user, I can switch the deck of a card 
+  * PUT `/api/move/:cardId/`
+
 * As a logged in user, I can delete a card 
   * DELETE `/api/cards/:cardId/`
 
