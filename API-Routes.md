@@ -38,6 +38,12 @@
 * As a logged in user, I can edit my deck list
   * PUT `/api/decklists/:decklistId/`
 
+* As a logged in user, I can add a deck to my deck list
+  * PUT `/api/decklists/:decklistId/add/:deckId/`
+
+* As a logged in user, I can remove a deck from my deck list
+  * PUT `/api/decklists/:decklistId/remove/:deckId/`
+
 * As a logged in user, I can delete my deck list
   * DELETE `/api/decklists/:decklistId/`
 
