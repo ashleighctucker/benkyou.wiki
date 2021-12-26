@@ -1,7 +1,13 @@
 # Decks
 
-* As a logged in user, I can get my decks (cards eager loaded in deck)
+* As a logged in user, I can get my decks 
   * GET `/api/users/:userId/decks/`
+
+* Get a single deck's information
+  * GET `/api/decks/:deckId/`
+
+* Get a the 15 most recently created decks in db
+  * GET `/api/decks/recent/`
 
 * As a logged in user, I can create a new deck
   * POST `/api/decks/`
@@ -32,6 +38,12 @@
 * As a logged in user, I can get my deck lists 
   * GET `/api/users/:userId/decklists/`
 
+* Get a single decklists's information
+  * GET `/api/decklists/:decklistId/`
+
+* Get all cards in a deckles
+  * GET `/api/decklists/cards/:decklistId/`
+
 * As a logged in user, I can create a deck list
   * POST `/api/decklists/`
 
@@ -47,6 +59,11 @@
 * As a logged in user, I can delete my deck list
   * DELETE `/api/decklists/:decklistId/`
 
+# Categories
+
+* Gets all categories in db
+  * GET `/api/categories/`
+
 # Search
 
 * As a user, can search decks 
@@ -56,3 +73,4 @@
 
 * As a logged in user, I can see my badges 
   * GET `/api/users/:userId/badges/`
+
