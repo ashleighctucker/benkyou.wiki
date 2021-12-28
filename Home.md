@@ -1,4 +1,4 @@
-Welcome to the manabu wiki!
+Welcome to the Benkyou wiki!
 
 
-[Benkyou App Database Schema](https://github.com/ashleighctucker/benkyou/wiki/Database-Schema)
+Check out the [Database Schema](https://github.com/ashleighctucker/benkyou/wiki/Database-Schema) for Benkyou.
