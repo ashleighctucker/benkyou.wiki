@@ -26,5 +26,5 @@
 # Badges (R)
 * Logged in users can earn badges by completing decks 
 
-# Edit Profile 
+# Edit Profile (U)
 * Logged in users can edit their profile information after sign up, including adding a profile photo
