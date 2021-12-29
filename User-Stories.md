@@ -205,5 +205,5 @@ As a logged in user, I would like to be able to delete a list of decks.
 ### User Story
 As a logged in user, I can see my badges in my profile. 
 * Acceptance Criteria
-- [ ] On each deck page there is a button to mark the deck as mastered 
-- [ ] After mastering decks, users are sometimes rewarded badges which will be displayed on the profile page 
+- [ ] On each deck page there is a button to mark the deck as completed
+- [ ] After completing decks, users are sometimes rewarded badges which will be displayed on the profile page 
