@@ -14,7 +14,7 @@
 
 ![newcard](https://github.com/ashleighctucker/manabu/blob/main/images/wireframes/new_card.png)
 
-# Create Card List 
+# Create Deck List 
 
 ![createlist](https://github.com/ashleighctucker/manabu/blob/main/images/wireframes/Create-List.png)
 
