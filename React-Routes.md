@@ -2,7 +2,6 @@
 
 * User profile located at:
   * `/profile`
-    * Includes links to decks, lists and a lists of badges 
 
 # Decks & Cards (Manabu)
 
@@ -25,30 +24,18 @@
 
 * Card/Study view at:
   * `/decks/:deckId/benkyou`
-  * OR `/decklists/:decklistId/benkyou` (all mixed cards in decklist)
+  * OR `/decklists/:decklistId/benkyou` 
 
 * Shuffled Study view at:
   * `/decks/:deckId/shuffle-benkyou`
-  * OR `/decklists/:decklistId/shuffle-benkyou` (all mixed cards in decklist)
+  * OR `/decklists/:decklistId/shuffle-benkyou`
 
 # Decks (Explore and Search)
   
-* View deck categories at:
-  * `/benkyou/categories`
-
-* Category Pages at:
-  * `/benkyou/categories/:categoryId` (shows decks in the db in that category, sorted by recently updated)
-
 * View Search Results at:
   * `/benkyou/search-results`
 
-# Badges (explore)
 
-* View Available Badges:
-  * `/benkyou/badges`
-
-* Badge Leader Board:
-  * `/benkyou/gakusei`
 
 
 
